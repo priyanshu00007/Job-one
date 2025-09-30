@@ -1,5 +1,3 @@
-# README.md
-
 ```markdown
 # 🚀 Job Search Aggregator Backend API
 
