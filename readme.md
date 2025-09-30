@@ -1,4 +1,4 @@
-```markdown
+
 # 🚀 Job Search Aggregator Backend API
 
 <div align="center">
@@ -87,7 +87,6 @@ This Job Search Aggregator Backend API is designed to solve the problem of fragm
 
 ## 📁 Project Structure
 
-```
 job-search-backend/
 ├── src/
 │   ├── controllers/         # Request handlers
@@ -113,7 +112,7 @@ job-search-backend/
 ├── .gitignore
 ├── package.json
 └── README.md
-```
+
 
 ## 🚀 Installation
 
